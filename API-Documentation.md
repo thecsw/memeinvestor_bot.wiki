@@ -258,22 +258,23 @@ $ curl 'https://memes.market/api/investors/top?per_page=3'
 
 ## 6. Summary
 
-Returns a summary of the stats for the main page of memes.market. This is a website-specific request.
+Returns a summary of basic meme market stats. This is used for the main page and website-specific.
+
 ``` bash
-$ curl 'https://memes.market/api/summary?per_page=2'
+$ curl 'https://memes.market/api/summary?per_page=3'
 
 {
 	"coins": {
 		"invested": {
-			"coins": 208061320822
+			"coins": 277771117185
 		},
 		"total": {
-			"coins": 250673002132
+			"coins": 215124374328
 		}
 	},
 	"investments": {
 		"active": {
-			"investments": 525
+			"investments": 388
 		}
 	},
 	"investors": {
@@ -281,11 +282,11 @@ $ curl 'https://memes.market/api/summary?per_page=2'
 			{
 				"id": "65277",
 				"name": "lukenamop",
-				"completed": 167,
+				"completed": 169,
 				"badges": "[]",
 				"firm": 51,
 				"firm_role": "ceo",
-				"networth": 77252593483
+				"networth": 85091055964
 			},
 			{
 				"id": "67546",
@@ -296,6 +297,16 @@ $ curl 'https://memes.market/api/summary?per_page=2'
 				"firm": 1,
 				"firm_role": "ceo",
 				"networth": 67258973992
+			},
+			{
+				"id": "10400",
+				"name": "youngmemeguy",
+				"balance": 62506871545,
+				"completed": 251,
+				"badges": "[\"top-s1\"]",
+				"firm": 51,
+				"firm_role": "exec",
+				"networth": 62506871545
 			}
 		]
 	}
